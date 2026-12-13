@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VectorVibe — Websites &amp; Brand Identities</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandHomeLink">
+        <span class="logo-badge" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#1E162B" />
+            <path d="M7.5 8.5L14 20L20.5 8.5" stroke="#F3E8FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="14" cy="10" r="2.2" fill="#E9D5FF" />
+          </svg>
+        </span>
+        <span class="brand-name">VectorVibe</span>
+      </a>
+
+      <nav class="page-switch" aria-label="Primary Page Switcher">
+        <button type="button" class="nav-btn active" data-page="home">1. Home &amp; Work</button>
+        <button type="button" class="nav-btn" data-page="about-contact">2. About, FAQ &amp; Contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- PAGE 1: HOME & WORK -->
+    <section id="page-home" class="page-view active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">VectorVibe Studio • Web &amp; Graphic Design</span>
+            <h1>We design clean websites and bold brand identities that help local businesses grow.</h1>
+            <p class="hero-subtext">
+              We craft fast, mobile-friendly websites, clear logos, and practical digital tools built around real people and real business goals.
+            </p>
+            <div class="hero-actions">
+              <a href="#portfolio-section" class="btn btn-primary">Explore Our Work</a>
+              <button type="button" class="btn btn-secondary" id="jumpToContactBtn">Start a Conversation</button>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="VectorVibe Brand Preview">
+            <div class="hero-card-top">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="card-tag">Light Purple Brand Identity</span>
+            </div>
+            <div class="hero-brand-showcase">
+              <div class="showcase-mark">VV</div>
+              <div>
+                <p class="showcase-title">Built for Clarity &amp; Speed</p>
+                <p class="showcase-desc">Responsive layouts, unmistakable brand visuals, and direct ways for customers to reach you.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="portfolio-section" class="section container">
+        <div class="section-heading">
+          <h2>Selected Work &amp; Live Builds</h2>
+          <p>Every project starts with a real problem—making information easier to find, bookings simpler, or products easier to browse.</p>
+        </div>
+
+        <div id="portfolioGrid" class="portfolio-grid"></div>
+      </section>
+    </section>
+
+    <!-- PAGE 2: ABOUT, FAQ & CONTACT -->
+    <section id="page-about-contact" class="page-view">
+      <section class="section container about-strip">
+        <div class="section-heading">
+          <h2>Behind VectorVibe</h2>
+          <p>
+            We're a hands-on design and web build studio focused on honest communication, clean code, and websites that work smoothly on everyday phones as well as desktops. No jargon, no bloated templates—just thoughtful work that fits your business.
+          </p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers on how we work together from first sketch to launch.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do we kick off a website or logo project?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Reach out via WhatsApp, phone, or email with what your business does and what you need most. We share a clear plan, timeline, and scope before writing a line of code.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Will my website work well on smartphones?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. We design mobile-first so text is easy to read, buttons are easy to tap, and pages load quickly even on slower mobile data connections.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can we update or add new projects and pages later?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Definitely. We organize code cleanly so adding new work, updating contact details, or expanding features stays straightforward as your business grows.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact-section" class="section container">
+        <div class="section-heading">
+          <h2>Get in Touch With Us</h2>
+          <p>Have an idea or a quick question? Reach out on WhatsApp or drop us a message, and we'll get back to you promptly.</p>
+        </div>
+
+        <div class="contact-channels">
+          <a href="tel:0141492803" class="channel-card">
+            <span class="channel-label">1. Direct Call</span>
+            <strong>0141 492 803</strong>
+            <span>Tap to call VectorVibe directly</span>
+          </a>
+
+          <a href="https://wa.me/254141492803?text=Hello%20VectorVibe%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-label">2. WhatsApp</span>
+            <strong>Chat on WhatsApp</strong>
+            <span>Quick back-and-forth for project ideas</span>
+          </a>
+
+          <button type="button" class="channel-card channel-btn" id="openHelpDrawerBtn">
+            <span class="channel-label">3. Online Quick-Help</span>
+            <strong>Instant Guidance</strong>
+            <span>Check common startup &amp; hosting tips</span>
+          </button>
+
+          <div class="channel-card email-card">
+            <span class="channel-label">4. Email Message</span>
+            <strong>mutugistephen864@gmail.com</strong>
+            <form id="contactForm" class="contact-form">
+              <input type="text" id="senderName" name="senderName" placeholder="Your name" required />
+              <input type="email" id="senderEmail" name="senderEmail" placeholder="Your email" required />
+              <textarea id="senderMessage" name="senderMessage" rows="3" placeholder="Tell us about your project..." required></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Quick-Help Drawer -->
+  <aside id="helpDrawer" class="help-drawer" aria-hidden="true">
+    <div class="help-drawer-inner">
+      <div class="help-drawer-header">
+        <h3>VectorVibe Quick Help</h3>
+        <button type="button" id="closeHelpDrawerBtn" class="close-btn" aria-label="Close help panel">&times;</button>
+      </div>
+      <p>Need fast direction before sending a full brief?</p>
+      <ul class="help-tips">
+        <li><strong>New brand?</strong> Share your business name, who you serve, and colors you like.</li>
+        <li><strong>Existing site?</strong> Send your current link and what you want to improve.</li>
+        <li><strong>Fastest reply:</strong> WhatsApp or direct call works great for quick questions.</li>
+      </ul>
+      <a href="https://wa.me/254141492803?text=Hi%20VectorVibe%2C%20I%20checked%20Quick%20Help%20and%20have%20a%20question." target="_blank" rel="noopener noreferrer" class="btn btn-primary full-width">Continue on WhatsApp</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> VectorVibe. Designed with care.</p>
+      <p>Email: <a href="mailto:mutugistephen864@gmail.com">mutugistephen864@gmail.com</a> &bull; Tel/WhatsApp: <a href="tel:0141492803">0141 492 803</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
